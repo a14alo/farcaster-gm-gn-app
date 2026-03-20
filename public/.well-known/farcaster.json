@@ -1,0 +1,17 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjEsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHhFNjAzRTQ4NjdENzU0OEI5NzhBRjhFODM5QjU0NzExMzUxNzUzNjQ3In0",
+    "payload": "eyJkb21haW4iOiJtaW5pYXBwcy5mYXJjYXN0ZXIueHl6In0",
+    "signature": "MHhmNGU5ZmI3YWU5MzhlNTc1NTBjNWIzYjRlZGJlZDE3ZmIyNzA0ZGIzMmVhOTVjZTZjZmE5YjYzY2I0YTBjYjNmNmU4ZDI3MjJhYzdjOTM0MThjNDgyODViZGIzMGUzYmI2ZDcwMTI3MzA4ZDE3YjBiMTA5N2E3MGVjOWNiOGQxOTFi"
+  },
+  "frame": {
+    "version": "next",
+    "name": "GM Daily on Base",
+    "iconUrl": "https://cdn.builder.io/api/v1/image/assets/TEMP/9756b3248bdd48d596519e7d98958e9df5588654dadf0bb17a71fc435bcb37b3",
+    "homeUrl": "/",
+    "imageUrl": "https://cdn.builder.io/api/v1/image/assets/TEMP/9756b3248bdd48d596519e7d98958e9df5588654dadf0bb17a71fc435bcb37b3",
+    "splashImageUrl": "https://cdn.builder.io/api/v1/image/assets/TEMP/9756b3248bdd48d596519e7d98958e9df5588654dadf0bb17a71fc435bcb37b3",
+    "splashBackgroundColor": "#0052FF",
+    "webhookUrl": "/api/webhook"
+  }
+}
